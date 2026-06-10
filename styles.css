@@ -1,0 +1,131 @@
+/* Estilos Base Obligatorios */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* --- MENÚ SUPERIOR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-weight: bold;
+    background-color: #e2f0d9;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-login {
+    text-decoration: none;
+    color: #333;
+}
+
+.btn-signup {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* --- SECCIÓN PRINCIPAL --- */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-sub {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.hero-title {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Color morado/azul de la palabra "using AI" */
+.text-purple {
+    color: #6366f1; 
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 15px 35px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.hero-info {
+    color: #666;
+    font-size: 14px;
+}
+
+.hero-info span {
+    margin: 0 5px;
+}
+
+/* --- RECUADRO DEL VIDEO / DASHBOARD --- */
+.video-container {
+    max-width: 800px;
+    height: 450px;
+    margin: 30px auto;
+    background-color: #f3f4f6; /* Fondo gris claro básico */
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Botón Play Redondo */
+.play-button {
+    width: 80px;
+    height: 80px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Triángulo negro de Play */
+.play-triangle {
+    width: 0;
+    height: 0;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    border-left: 20px solid #000000;
+    margin-left: 5px;
+}
